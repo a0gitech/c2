@@ -1,0 +1,61 @@
+{
+  "source": "Specific_Heat_Grouped_All_MiddleEast_Iran(3).xlsx / All Products, major bilingual categories; original 206 product records preserved",
+  "categories": [
+    {
+      "key": "Vegetables",
+      "labelFa": "سبزیجات"
+    },
+    {
+      "key": "Fruits",
+      "labelFa": "میوه‌ها"
+    },
+    {
+      "key": "Whole Fish",
+      "labelFa": "ماهی کامل"
+    },
+    {
+      "key": "Shellfish",
+      "labelFa": "صدف‌داران و سخت‌پوستان خوراکی"
+    },
+    {
+      "key": "Beef",
+      "labelFa": "گوشت گاو"
+    },
+    {
+      "key": "Pork",
+      "labelFa": "گوشت خوک"
+    },
+    {
+      "key": "Poultry Products",
+      "labelFa": "فرآورده‌های طیور"
+    },
+    {
+      "key": "Egg",
+      "labelFa": "تخم‌مرغ"
+    },
+    {
+      "key": "Lamb",
+      "labelFa": "گوشت گوسفند"
+    },
+    {
+      "key": "Dairy Products",
+      "labelFa": "محصولات لبنی"
+    },
+    {
+      "key": "Nuts, Shelled",
+      "labelFa": "مغزهای خوراکی بدون پوست"
+    },
+    {
+      "key": "Candy",
+      "labelFa": "شیرینی و شکلات"
+    },
+    {
+      "key": "Juice and Beverages",
+      "labelFa": "آبمیوه و نوشیدنی‌ها"
+    },
+    {
+      "key": "Miscellaneous",
+      "labelFa": "سایر مواد غذایی"
+    }
+  ]
+}

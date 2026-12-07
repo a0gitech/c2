@@ -1,0 +1,793 @@
+{
+  "source": "Comp-Cond-Evap for Applications.xlsx",
+  "refrigerant": "R22",
+  "compressors": [
+    {
+      "model": "BR3Z4-18.1",
+      "hp": 3.0,
+      "points": [
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 10.4,
+          "power": 3.8,
+          "amps": 7.0,
+          "condenser": 14.3,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 8.4,
+          "power": 3.6,
+          "amps": 6.6,
+          "condenser": 12.0,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 6.6,
+          "power": 3.2,
+          "amps": 6.2,
+          "condenser": 9.9,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 5.1,
+          "power": 2.9,
+          "amps": 5.7,
+          "condenser": 8.0,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR4Z4-22.7",
+      "hp": 4.0,
+      "points": [
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 13.3,
+          "power": 4.9,
+          "amps": 8.4,
+          "condenser": 18.3,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 10.7,
+          "power": 4.6,
+          "amps": 7.9,
+          "condenser": 15.3,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 8.5,
+          "power": 4.1,
+          "amps": 7.2,
+          "condenser": 12.6,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 6.6,
+          "power": 3.7,
+          "amps": 6.6,
+          "condenser": 10.3,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR5G4-18.1",
+      "hp": 5.0,
+      "points": [
+        {
+          "te": 5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 15.7,
+          "power": 4.2,
+          "amps": 7.8,
+          "condenser": 19.9,
+          "status": "STD"
+        },
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 10.5,
+          "power": 3.8,
+          "amps": 7.3,
+          "condenser": 14.3,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 8.4,
+          "power": 3.5,
+          "amps": 6.9,
+          "condenser": 11.9,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 6.6,
+          "power": 3.2,
+          "amps": 6.6,
+          "condenser": 9.9,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 5.1,
+          "power": 2.9,
+          "amps": 6.2,
+          "condenser": 8.1,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR7G4-26.8",
+      "hp": 7.0,
+      "points": [
+        {
+          "te": 5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 22.9,
+          "power": 6.2,
+          "amps": 11.1,
+          "condenser": 29.1,
+          "status": "STD"
+        },
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 15.4,
+          "power": 5.6,
+          "amps": 10.3,
+          "condenser": 21.1,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 12.4,
+          "power": 5.2,
+          "amps": 9.8,
+          "condenser": 17.7,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 9.9,
+          "power": 4.7,
+          "amps": 9.2,
+          "condenser": 14.7,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 7.7,
+          "power": 4.3,
+          "amps": 8.7,
+          "condenser": 12.0,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR10G4-34.7",
+      "hp": 10.0,
+      "points": [
+        {
+          "te": 5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 31.8,
+          "power": 8.0,
+          "amps": 14.4,
+          "condenser": 39.9,
+          "status": "STD"
+        },
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 21.2,
+          "power": 7.2,
+          "amps": 13.1,
+          "condenser": 28.4,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 16.9,
+          "power": 6.6,
+          "amps": 12.3,
+          "condenser": 23.6,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 13.3,
+          "power": 6.0,
+          "amps": 11.5,
+          "condenser": 19.3,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 10.2,
+          "power": 5.3,
+          "amps": 10.6,
+          "condenser": 15.6,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR15G4-48.5",
+      "hp": 15.0,
+      "points": [
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 29.3,
+          "power": 10.0,
+          "amps": 18.4,
+          "condenser": 39.4,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 23.4,
+          "power": 9.2,
+          "amps": 17.3,
+          "condenser": 32.6,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 18.3,
+          "power": 8.3,
+          "amps": 16.1,
+          "condenser": 26.6,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 14.0,
+          "power": 7.3,
+          "amps": 14.9,
+          "condenser": 21.4,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR20G4-56.3",
+      "hp": 20.0,
+      "points": [
+        {
+          "te": -5.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 34.6,
+          "power": 11.8,
+          "amps": 20.9,
+          "condenser": 46.4,
+          "status": "STD"
+        },
+        {
+          "te": -10.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 27.7,
+          "power": 10.8,
+          "amps": 19.6,
+          "condenser": 38.6,
+          "status": "STD"
+        },
+        {
+          "te": -15.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 21.8,
+          "power": 9.8,
+          "amps": 18.3,
+          "condenser": 31.7,
+          "status": "STD"
+        },
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 16.8,
+          "power": 8.7,
+          "amps": 16.9,
+          "condenser": 25.6,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR25DS6-42.3",
+      "hp": 25.0,
+      "points": [
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 38.6,
+          "power": 21.4,
+          "amps": 34.9,
+          "condenser": 60.0,
+          "status": "STD"
+        },
+        {
+          "te": -25.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 32.3,
+          "power": 19.5,
+          "amps": 32.3,
+          "condenser": 51.8,
+          "status": "STD"
+        },
+        {
+          "te": -35.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 21.6,
+          "power": 15.8,
+          "amps": 27.3,
+          "condenser": 37.5,
+          "status": "STD"
+        },
+        {
+          "te": -40.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 17.1,
+          "power": 14.0,
+          "amps": 24.9,
+          "condenser": 31.1,
+          "status": "STD"
+        }
+      ]
+    },
+    {
+      "model": "BR30DS6-50.5",
+      "hp": 30.0,
+      "points": [
+        {
+          "te": -20.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 46.2,
+          "power": 25.4,
+          "amps": 42.2,
+          "condenser": 71.6,
+          "status": "STD"
+        },
+        {
+          "te": -25.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 38.7,
+          "power": 23.3,
+          "amps": 39.2,
+          "condenser": 62.0,
+          "status": "STD"
+        },
+        {
+          "te": -35.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 25.9,
+          "power": 19.0,
+          "amps": 33.0,
+          "condenser": 44.9,
+          "status": "STD"
+        },
+        {
+          "te": -40.0,
+          "tc": 45.0,
+          "subcool": 2.0,
+          "superheat": 10.0,
+          "qc": 20.5,
+          "power": 16.8,
+          "amps": 29.9,
+          "condenser": 37.3,
+          "status": "STD"
+        }
+      ]
+    }
+  ],
+  "condensers": [
+    {
+      "model": "AT.AC.V.S.140A",
+      "dt": {
+        "15": 6.8,
+        "12": 5.3,
+        "10": 4.3,
+        "7": 2.8
+      },
+      "fans": 1,
+      "fan_w": 180,
+      "air_m3h": 4160
+    },
+    {
+      "model": "AT.AC.V.S.140B",
+      "dt": {
+        "15": 8.8,
+        "12": 6.9,
+        "10": 5.6,
+        "7": 3.7
+      },
+      "fans": 1,
+      "fan_w": 180,
+      "air_m3h": 3897
+    },
+    {
+      "model": "AT.AC.V.S.240A",
+      "dt": {
+        "15": 17.4,
+        "12": 13.7,
+        "10": 11.2,
+        "7": 7.4
+      },
+      "fans": 2,
+      "fan_w": 360,
+      "air_m3h": 6395
+    },
+    {
+      "model": "AT.AC.V.S.240B",
+      "dt": {
+        "15": 22,
+        "12": 17.2,
+        "10": 14,
+        "7": 9.2
+      },
+      "fans": 2,
+      "fan_w": 360,
+      "air_m3h": 7643
+    },
+    {
+      "model": "AT.AC.V.S.145A",
+      "dt": {
+        "15": 8.4,
+        "12": 6.4,
+        "10": 5.2,
+        "7": 3.5
+      },
+      "fans": 1,
+      "fan_w": 250,
+      "air_m3h": 4496
+    },
+    {
+      "model": "AT.AC.V.S.150A",
+      "dt": {
+        "15": 17.6,
+        "12": 13.7,
+        "10": 11.1,
+        "7": 7.3
+      },
+      "fans": 1,
+      "fan_w": 414,
+      "air_m3h": 6834
+    },
+    {
+      "model": "AT.AC.V.S.150B",
+      "dt": {
+        "15": 16.5,
+        "12": 12.8,
+        "10": 10.4,
+        "7": 6.7
+      },
+      "fans": 1,
+      "fan_w": 414,
+      "air_m3h": 6644
+    },
+    {
+      "model": "AT.AC.V.S.250A",
+      "dt": {
+        "15": 35.8,
+        "12": 27.4,
+        "10": 22.2,
+        "7": 14.4
+      },
+      "fans": 2,
+      "fan_w": 828,
+      "air_m3h": 13842
+    },
+    {
+      "model": "AT.AC.V.S.250B",
+      "dt": {
+        "15": 40.4,
+        "12": 31.6,
+        "10": 25.8,
+        "7": 17
+      },
+      "fans": 2,
+      "fan_w": 828,
+      "air_m3h": 15083
+    },
+    {
+      "model": "AT.AC.V.S.350A",
+      "dt": {
+        "15": 55.6,
+        "12": 43.2,
+        "10": 34.9,
+        "7": 22.6
+      },
+      "fans": 3,
+      "fan_w": 1242,
+      "air_m3h": 21532
+    },
+    {
+      "model": "AT.AC.V.S.350B",
+      "dt": {
+        "15": 60.8,
+        "12": 47.7,
+        "10": 39,
+        "7": 25.9
+      },
+      "fans": 3,
+      "fan_w": 1242,
+      "air_m3h": 22655
+    },
+    {
+      "model": "AT.AC.V.D.450A",
+      "dt": {
+        "15": 88,
+        "12": 62.5,
+        "10": 50.8,
+        "7": 33.4
+      },
+      "fans": 4,
+      "fan_w": 1656,
+      "air_m3h": 30002
+    },
+    {
+      "model": "AT.AC.V.D.650A",
+      "dt": {
+        "15": 101.2,
+        "12": 78.2,
+        "10": 62.9,
+        "7": 40.2
+      },
+      "fans": 6,
+      "fan_w": 2484,
+      "air_m3h": 40604
+    },
+    {
+      "model": "AT.AC.V.D.650B",
+      "dt": {
+        "15": 110.7,
+        "12": 85.9,
+        "10": 69.4,
+        "7": 44.9
+      },
+      "fans": 6,
+      "fan_w": 2484,
+      "air_m3h": 42911
+    }
+  ],
+  "evaporators": [
+    {
+      "model": "AT-EV-C-148A",
+      "fin_mm": 8,
+      "sc1": 3.98,
+      "sc2": 2.18,
+      "sc3": 1.74,
+      "fans": 1,
+      "fan_w": 300,
+      "defrost_w": 2.8,
+      "air_m3h": 3600
+    },
+    {
+      "model": "AT-EV-C-148B",
+      "fin_mm": 8,
+      "sc1": 4.93,
+      "sc2": 3.08,
+      "sc3": 2.27,
+      "fans": 1,
+      "fan_w": 300,
+      "defrost_w": 3.2,
+      "air_m3h": 4000
+    },
+    {
+      "model": "AT-EV-C-148C",
+      "fin_mm": 8,
+      "sc1": 6.51,
+      "sc2": 4.29,
+      "sc3": 3.05,
+      "fans": 1,
+      "fan_w": 300,
+      "defrost_w": 3.2,
+      "air_m3h": 3500
+    },
+    {
+      "model": "AT-EV-C-248A",
+      "fin_mm": 8,
+      "sc1": 8.56,
+      "sc2": 5.55,
+      "sc3": 4.07,
+      "fans": 2,
+      "fan_w": 600,
+      "defrost_w": 4.8,
+      "air_m3h": 7200
+    },
+    {
+      "model": "AT-EV-C-248B",
+      "fin_mm": 8,
+      "sc1": 10.03,
+      "sc2": 6.32,
+      "sc3": 4.66,
+      "fans": 2,
+      "fan_w": 600,
+      "defrost_w": 6,
+      "air_m3h": 8100
+    },
+    {
+      "model": "AT-EV-C-248C",
+      "fin_mm": 8,
+      "sc1": 13.29,
+      "sc2": 8.76,
+      "sc3": 6.27,
+      "fans": 2,
+      "fan_w": 600,
+      "defrost_w": 6,
+      "air_m3h": 7000
+    },
+    {
+      "model": "AT-EV-C-258A",
+      "fin_mm": 8,
+      "sc1": 26.66,
+      "sc2": 17.55,
+      "sc3": 12.53,
+      "fans": 2,
+      "fan_w": 1600,
+      "defrost_w": 10.2,
+      "air_m3h": 14500
+    },
+    {
+      "model": "AT-EV-C-258B",
+      "fin_mm": 8,
+      "sc1": 27.78,
+      "sc2": 18.16,
+      "sc3": 13.16,
+      "fans": 2,
+      "fan_w": 1600,
+      "defrost_w": 10.2,
+      "air_m3h": 15500
+    },
+    {
+      "model": "AT-EV-C-358A",
+      "fin_mm": 8,
+      "sc1": 34.7,
+      "sc2": 22.94,
+      "sc3": 16.39,
+      "fans": 3,
+      "fan_w": 2400,
+      "defrost_w": 14,
+      "air_m3h": 21000
+    },
+    {
+      "model": "AT-EV-C-358B",
+      "fin_mm": 8,
+      "sc1": 37.61,
+      "sc2": 24.54,
+      "sc3": 17.95,
+      "fans": 3,
+      "fan_w": 2400,
+      "defrost_w": 15.4,
+      "air_m3h": 21750
+    },
+    {
+      "model": "AT-EV-C-458A",
+      "fin_mm": 8,
+      "sc1": 48.73,
+      "sc2": 32.36,
+      "sc3": 22.74,
+      "fans": 4,
+      "fan_w": 3200,
+      "defrost_w": 17.5,
+      "air_m3h": 29000
+    },
+    {
+      "model": "AT-EV-C-458B",
+      "fin_mm": 8,
+      "sc1": 55.25,
+      "sc2": 36.05,
+      "sc3": 26.28,
+      "fans": 4,
+      "fan_w": 3200,
+      "defrost_w": 21.7,
+      "air_m3h": 31000
+    }
+  ]
+}
